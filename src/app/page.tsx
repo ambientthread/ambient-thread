@@ -640,7 +640,8 @@ function GetInvolved() {
               </h3>
               <p className="mt-4 text-paper/75">
                 Help us reach $2,000 on Giving Tuesday to begin building the Ambient Thread iOS app
-                and the foundation behind it.
+                and the foundation behind it. Donations are tax-deductible and processed securely
+                through Zeffy.
               </p>
             </div>
             <div className="w-full lg:w-auto lg:max-w-lg lg:shrink-0">
