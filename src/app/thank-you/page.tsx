@@ -19,7 +19,13 @@ export const metadata: Metadata = {
 const NEXT_STEPS = [
   "Melissa, our founder, reads every message personally and will reply to the email address you shared.",
   "If you asked about volunteering, partnering, or sharing your story, she will follow up with next steps.",
-  "Thought of something else? Email AmbientThread@gmail.com anytime.",
+  <>
+    Thought of something else? Email{" "}
+    <a href="mailto:hello@ambientthread.org" className="font-semibold text-ink underline underline-offset-4">
+      hello@ambientthread.org
+    </a>{" "}
+    anytime.
+  </>,
 ];
 
 const RETURN_LINKS = [
@@ -62,8 +68,8 @@ export default function ThankYouPage() {
           <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 lg:py-20">
             <h2 className="font-display text-3xl font-semibold sm:text-4xl">What happens next</h2>
             <ul className="mt-8 max-w-3xl space-y-5">
-              {NEXT_STEPS.map((step) => (
-                <li key={step} className="flex items-start gap-4 text-lg text-ink-soft">
+              {NEXT_STEPS.map((step, i) => (
+                <li key={i} className="flex items-start gap-4 text-lg text-ink-soft">
                   <span aria-hidden="true" className="mt-2.5 h-2.5 w-2.5 shrink-0 rounded-full bg-gold" />
                   <span>{step}</span>
                 </li>

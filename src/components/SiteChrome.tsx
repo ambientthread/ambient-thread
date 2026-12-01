@@ -145,8 +145,8 @@ export function Footer() {
 
         <p className="mt-6 text-sm leading-relaxed text-paper/55">
           Contact:{" "}
-          <a href="mailto:Admin@ambientthread.org" className="underline underline-offset-4 hover:text-gold-bright">
-            Admin@ambientthread.org
+          <a href="mailto:hello@ambientthread.org" className="underline underline-offset-4 hover:text-gold-bright">
+            hello@ambientthread.org
           </a>
           <span className="mx-2" aria-hidden="true">·</span>
           <a href="tel:+15057504327" className="underline underline-offset-4 hover:text-gold-bright">

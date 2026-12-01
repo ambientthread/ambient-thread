@@ -613,7 +613,7 @@ function GetInvolved() {
 
         <div className="mt-12 flex flex-wrap items-center gap-4">
           <a
-            href="mailto:AmbientThread@gmail.com"
+            href="mailto:hello@ambientthread.org"
             className="inline-flex items-center gap-3 rounded-full bg-navy px-7 py-3.5 font-bold text-paper transition-colors duration-200 hover:bg-navy-raise"
           >
             <IconMail className="h-5 w-5 text-gold-bright" />

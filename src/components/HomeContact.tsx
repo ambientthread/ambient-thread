@@ -40,7 +40,7 @@ export function Contact() {
       const body = encodeURIComponent(
         `${message}\n\nName: ${name}\nEmail: ${email}\nInterested in: ${interest || "Not specified"}`
       );
-      window.location.href = `mailto:AmbientThread@gmail.com?subject=${subject}&body=${body}`;
+      window.location.href = `mailto:hello@ambientthread.org?subject=${subject}&body=${body}`;
       setStatus("error");
     }
   }
@@ -63,22 +63,22 @@ export function Contact() {
 
             <ul className="mt-10 space-y-5">
               <li>
-                <a href="mailto:AmbientThread@gmail.com" className="group flex items-center gap-4">
+                <a href="mailto:hello@ambientthread.org" className="group flex items-center gap-4">
                   <span className="flex h-11 w-11 items-center justify-center rounded-full bg-navy text-gold-bright">
                     <IconMail />
                   </span>
                   <span className="font-bold text-ink underline-offset-4 group-hover:underline">
-                    AmbientThread@gmail.com
+                    hello@ambientthread.org
                   </span>
                 </a>
               </li>
               <li>
-                <a href="mailto:Admin@ambientthread.org" className="group flex items-center gap-4">
+                <a href="mailto:admin@ambientthread.org" className="group flex items-center gap-4">
                   <span className="flex h-11 w-11 items-center justify-center rounded-full bg-navy text-gold-bright">
                     <IconMail />
                   </span>
                   <span className="font-bold text-ink underline-offset-4 group-hover:underline">
-                    Admin@ambientthread.org
+                    admin@ambientthread.org
                     <span className="block text-sm font-normal text-ink-soft">Administrative inquiries</span>
                   </span>
                 </a>
@@ -218,8 +218,16 @@ export function Contact() {
               <p role="status" className="mt-5 min-h-[1.5rem] text-gold-bright">
                 {status === "sent" &&
                   "Thank you! Your message is on its way. We will get back to you soon."}
-                {status === "error" &&
-                  "We could not send that automatically, so your email app should have opened instead. If it did not, please email us directly at AmbientThread@gmail.com."}
+                {status === "error" && (
+                  <>
+                    We could not send that automatically, so your email app should have opened instead. If it did
+                    not, please email us directly at{" "}
+                    <a href="mailto:hello@ambientthread.org" className="underline underline-offset-4">
+                      hello@ambientthread.org
+                    </a>
+                    .
+                  </>
+                )}
               </p>
             </form>
           </div>
