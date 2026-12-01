@@ -244,6 +244,14 @@ function Story() {
             <p className="mt-6 text-sm text-paper/60">
               Melissa Burns, founder of the Ambient Thread Foundation
             </p>
+            <p className="mt-2 text-sm">
+              <a
+                href="mailto:melissa@ambientthread.org"
+                className="text-gold-bright underline underline-offset-4 hover:text-paper"
+              >
+                melissa@ambientthread.org
+              </a>
+            </p>
           </div>
 
           <div className="lg:col-span-7">
