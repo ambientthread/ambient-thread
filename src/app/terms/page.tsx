@@ -62,8 +62,8 @@ export default function TermsPage() {
               Donations are made through Zeffy and are subject to Zeffy&rsquo;s terms. As a 501(c)(3) public charity, we
               issue receipts for tax-deductible gifts to the extent allowed by law; please consult a tax professional
               about your situation. If you believe a donation was made in error, email{" "}
-              <a className={a} href="mailto:Admin@ambientthread.org">
-                Admin@ambientthread.org
+              <a className={a} href="mailto:admin@ambientthread.org">
+                admin@ambientthread.org
               </a>{" "}
               within 30 days and we will work with you on a refund where possible.
             </p>
@@ -121,8 +121,8 @@ export default function TermsPage() {
               </p>
               <p>
                 Questions:{" "}
-                <a className={a} href="mailto:Admin@ambientthread.org">
-                  Admin@ambientthread.org
+                <a className={a} href="mailto:admin@ambientthread.org">
+                  admin@ambientthread.org
                 </a>{" "}
                 or{" "}
                 <a className={a} href="tel:+15057504327">

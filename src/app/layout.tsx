@@ -66,7 +66,7 @@ const ORG_SCHEMA = {
   logo: `${SITE_URL}/images/logo.png`,
   description:
     "A nonprofit making everyday listening easier, more accessible, and more inclusive for people with different hearing and auditory needs.",
-  email: "AmbientThread@gmail.com",
+  email: "hello@ambientthread.org",
   telephone: "+1-505-750-4327",
   address: {
     "@type": "PostalAddress",

@@ -104,7 +104,7 @@ export default function PartnersPage() {
               </div>
               <div className="flex flex-wrap gap-4">
                 <a
-                  href="mailto:AmbientThread@gmail.com"
+                  href="mailto:hello@ambientthread.org"
                   className="rounded-full bg-gold px-8 py-3.5 font-bold text-navy transition-colors duration-200 hover:bg-gold-bright"
                 >
                   Email Us

@@ -108,8 +108,8 @@ export default function PrivacyPage() {
             <p>
               You can ask to see, correct or delete the information we hold about you, or ask us to stop contacting
               you, by emailing{" "}
-              <a className={a} href="mailto:Admin@ambientthread.org">
-                Admin@ambientthread.org
+              <a className={a} href="mailto:admin@ambientthread.org">
+                admin@ambientthread.org
               </a>
               . We will respond within 30 days.
             </p>
@@ -130,8 +130,8 @@ export default function PrivacyPage() {
             <>
               <p>
                 If we change this policy, we will update the date at the top of this page. Questions are welcome at{" "}
-                <a className={a} href="mailto:Admin@ambientthread.org">
-                  Admin@ambientthread.org
+                <a className={a} href="mailto:admin@ambientthread.org">
+                  admin@ambientthread.org
                 </a>{" "}
                 or{" "}
                 <a className={a} href="tel:+15057504327">
