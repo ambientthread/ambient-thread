@@ -2,7 +2,7 @@ import { Nav, Footer, DONATE_URL } from "@/components/SiteChrome";
 import { Contact } from "@/components/HomeContact";
 import { StickyBar } from "@/components/StickyBar";
 import { ResourceCards } from "@/components/ResourceCards";
-import { IconCompass, IconConversation, IconEar, IconHeadphones, IconHeart, IconInstagram, IconMail, IconSliders } from "@/components/icons";
+import { IconCompass, IconConversation, IconEar, IconHeadphones, IconFacebook, IconHeart, IconInstagram, IconMail, IconSliders } from "@/components/icons";
 
 /* ----------------------------------------------------------------------------
    Ambient Thread Foundation
@@ -635,6 +635,15 @@ function GetInvolved() {
           >
             <IconInstagram className="h-5 w-5" />
             Follow @AmbientThread
+          </a>
+          <a
+            href="https://www.facebook.com/profile.php?id=61593649786833"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 rounded-full border border-navy/30 px-7 py-3.5 font-bold text-ink transition-colors duration-200 hover:border-navy"
+          >
+            <IconFacebook className="h-5 w-5" />
+            Follow us on Facebook
           </a>
         </div>
 

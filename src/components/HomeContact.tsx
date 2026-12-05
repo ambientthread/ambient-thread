@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { IconInstagram, IconMail, IconPhone } from "@/components/icons";
+import { IconFacebook, IconInstagram, IconMail, IconPhone } from "@/components/icons";
 
 // The contact form is the only interactive part of the homepage body, so it is the
 // only section that ships as client JavaScript.
@@ -105,6 +105,21 @@ export function Contact() {
                   </span>
                   <span className="font-bold text-ink underline-offset-4 group-hover:underline">
                     @AmbientThread
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.facebook.com/profile.php?id=61593649786833"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-center gap-4"
+                >
+                  <span className="flex h-11 w-11 items-center justify-center rounded-full bg-navy text-gold-bright">
+                    <IconFacebook />
+                  </span>
+                  <span className="font-bold text-ink underline-offset-4 group-hover:underline">
+                    Ambient Thread on Facebook
                   </span>
                 </a>
               </li>
