@@ -140,12 +140,12 @@ function Mission() {
               Our Mission
             </p>
             <h2 className="font-display text-4xl font-semibold sm:text-5xl">
-              Making everyday listening easier, for everyone.
+              Making everyday listening more comfortable, for everyone.
             </h2>
             <div aria-hidden="true" className="mt-8 h-px w-24 bg-gold" />
             <p className="mt-8 text-lg text-ink-soft">
               We believe everyone should have access to high-quality audio tools that support
-              daily life and allow for personalized listening solutions.
+              daily life and allow for personalized listening tools.
             </p>
           </div>
 
@@ -207,7 +207,7 @@ function Mission() {
                   <p className="font-bold text-ink">Affordable on purpose</p>
                   <p className="text-ink-soft">
                     Audio customization should not be a luxury. We are designing for the phone
-                    you already carry, with affordability as a core goal.
+                    many people already carry, with affordability as a core goal.
                   </p>
                 </div>
               </li>
@@ -265,7 +265,7 @@ function Story() {
 
             <div className="mt-8 space-y-6 text-lg leading-relaxed text-paper/80">
               <p>
-                Our founder, Melissa Burns, is newly single-sided deaf. After needing urgent
+                Our founder, Melissa Burns, is single-sided deaf. After needing urgent
                 brain surgery to remove a huge acoustic neuroma in 2024, she woke up, at age
                 37, to a completely different listening experience.
               </p>
@@ -321,7 +321,7 @@ const APP_FEATURES = [
   {
     icon: IconCompass,
     title: "Your surroundings setting",
-    text: "Choose how much outside sound mixes in with your audio. It is your setting to adjust, on or off, anytime.",
+    text: "Choose how much outside sound mixes in with your audio, where your device and headphones support it.",
   },
   {
     icon: IconHeart,
@@ -406,7 +406,7 @@ function AppSection() {
             In Development
           </p>
           <h2 className="font-display text-4xl font-semibold sm:text-5xl">
-            An accessibility-focused audio app for iOS.
+            A wellness-focused audio-customization app for iOS.
           </h2>
           <p className="mt-6 text-lg text-ink-soft">
             Our flagship iOS app is being developed as a consumer audio-customization tool
@@ -443,8 +443,10 @@ function AppSection() {
               <p className="text-sm leading-relaxed text-ink-soft">
                 <span className="font-bold text-ink">A note on what this is: </span>
                 the app is intended for general wellness and everyday audio customization. It
-                is not a medical device, a hearing aid, or a treatment for hearing loss. The
-                full statement is in the footer below.
+                is not a medical device, hearing aid, or treatment, and is not intended to
+                diagnose, treat, or compensate for hearing loss. If you have concerns about your
+                hearing, please talk with a licensed healthcare professional. The full statement
+                is in the footer below.
               </p>
             </div>
           </div>
@@ -511,8 +513,8 @@ function HowWereBuilding() {
 
             <div className="mt-10 space-y-6 text-lg leading-relaxed text-paper/80">
               <p>
-                We believe that people most affected by a problem should have a meaningful
-                voice in shaping the solution, which is why we are community-informed by
+                We believe that people most affected by a design should have a meaningful
+                voice in shaping it, which is why we are community-informed by
                 design. We will be transparent about what we are learning, what we are still
                 exploring, and how feedback informs our next steps.
               </p>
@@ -582,7 +584,7 @@ const INVOLVEMENT = [
   },
   {
     title: "Stay in the loop",
-    text: "Become a hearing accessibility champion: follow us on Instagram for project updates, behind-the-scenes progress, and first access to opportunities.",
+    text: "Become a sound accessibility champion: follow us on Instagram for project updates, behind-the-scenes progress, and first access to opportunities.",
   },
 ];
 
@@ -647,13 +649,12 @@ function GetInvolved() {
             <div className="max-w-xl">
               <p className="eyebrow text-gold-bright">Support the Work</p>
               <h3 className="font-display mt-3 text-3xl font-semibold text-paper sm:text-4xl">
-                Every gift helps build what comes next.
+                Every donation moves the app closer to launch.
               </h3>
               <p className="mt-4 text-paper/75">
-                Help us reach our $2,000 goal to begin building the Ambient Thread app and the
-                foundation behind it. As a 501(c)(3) public charity, we can accept donations that
-                are tax-deductible to the extent allowed by law, and every gift is processed
-                securely through Zeffy.
+                Contributions go toward development and backend support for the foundation&rsquo;s
+                accessibility-focused iOS app. Donations are tax-deductible and processed securely
+                through Zeffy.
               </p>
               <p className="mt-4 text-sm text-paper/55">
                 Our future app is for general wellness and personal audio customization. It is not

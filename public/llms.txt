@@ -12,7 +12,7 @@ Website: https://ambientthread.org
 
 ## What we offer
 
-- A future iOS audio-customization app, currently in development (aiming for 2027; timing may change). It is designed around user control: a left-right balance setting, saved presets for everyday places, and a setting for how much outside sound mixes in. Headphone compatibility will be confirmed during testing.
+- A future iOS audio-customization app, currently in development (aiming for 2027; timing may change). It is designed around user control: a left-right balance setting, saved presets for everyday places, and a setting for how much outside sound mixes in, where devices and headphones support it. Headphone compatibility will be confirmed during testing.
 - Education, peer-informed support, and resource navigation for anyone who wants more comfort and choice in everyday sound.
 - Volunteer, advisory, and leadership-pipeline opportunities (remote-friendly).
 
