@@ -17,7 +17,7 @@ export const NAV_LINKS = [
 const FOOTER_LINKS = [...NAV_LINKS, { href: "/partners", label: "Partners" }];
 
 export const DONATE_URL =
-  "https://www.zeffy.com/en-US/donation-form/giving-tuesday-founding-supporters-campaign";
+  "https://www.zeffy.com/en-US/donation-form/donate-to-pay-our-developer-and-backend-support";
 
 export function Nav() {
   const [open, setOpen] = useState(false);
