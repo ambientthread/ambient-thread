@@ -2,7 +2,7 @@ import { Nav, Footer, DONATE_URL } from "@/components/SiteChrome";
 import { Contact } from "@/components/HomeContact";
 import { StickyBar } from "@/components/StickyBar";
 import { ResourceCards } from "@/components/ResourceCards";
-import { IconCompass, IconConversation, IconEar, IconHeadphones, IconFacebook, IconHeart, IconInstagram, IconMail, IconSliders } from "@/components/icons";
+import { IconConversation, IconEar, IconHeadphones, IconFacebook, IconHeart, IconInstagram, IconMail, IconSliders } from "@/components/icons";
 
 /* ----------------------------------------------------------------------------
    Ambient Thread Foundation
@@ -317,11 +317,6 @@ const APP_FEATURES = [
     icon: IconConversation,
     title: "Saved presets",
     text: "Save your favorite setups for the places you go, like dinner out, a family gathering, or your commute, and switch between them with a tap.",
-  },
-  {
-    icon: IconCompass,
-    title: "Your surroundings setting",
-    text: "Choose how much outside sound mixes in with your audio, where your device and headphones support it.",
   },
   {
     icon: IconHeart,
@@ -649,17 +644,19 @@ function GetInvolved() {
             <div className="max-w-xl">
               <p className="eyebrow text-gold-bright">Support the Work</p>
               <h3 className="font-display mt-3 text-3xl font-semibold text-paper sm:text-4xl">
-                Every donation moves the app closer to launch.
+                Every donation helps move the app forward.
               </h3>
               <p className="mt-4 text-paper/75">
                 Contributions go toward development and backend support for the foundation&rsquo;s
-                accessibility-focused iOS app. Donations are tax-deductible and processed securely
+                wellness-focused audio-customization app. Donations are tax-deductible and processed securely
                 through Zeffy.
               </p>
               <p className="mt-4 text-sm text-paper/55">
                 Our future app is for general wellness and personal audio customization. It is not
-                a medical device, a hearing aid, or a treatment. See the full statement in the
-                footer.
+                a medical device, hearing aid, or treatment, and is not intended to diagnose,
+                treat, or compensate for hearing loss. If you have concerns about your hearing,
+                please talk with a licensed healthcare professional. The full statement is in the
+                footer below.
               </p>
             </div>
             <a
