@@ -134,13 +134,12 @@ export function Footer() {
         </div>
 
         <p className="mt-6 max-w-4xl text-sm leading-relaxed text-paper/55">
-          The software application and the Ambient Thread Foundation are intended solely for
-          general wellness purposes to enhance and customize everyday consumer audio
-          experiences and situational environmental listening. This software does not provide
-          medical diagnoses, treatment, or clinical mitigation for hearing loss, single-sided
-          deafness, or any medical condition. It is not an FDA-approved medical device or a
-          registered hearing aid. Users experiencing persistent hearing difficulty should
-          consult a licensed healthcare professional.
+          The Ambient Thread software application is intended solely for general wellness
+          purposes to enhance and customize everyday consumer audio experiences. This software
+          is not intended to diagnose, treat, or compensate for hearing loss, single-sided
+          deafness, or any medical condition. It is not a medical device or a hearing aid. Users
+          experiencing persistent hearing difficulty should consult a licensed healthcare
+          professional.
         </p>
 
         <p className="mt-6 text-sm leading-relaxed text-paper/55">

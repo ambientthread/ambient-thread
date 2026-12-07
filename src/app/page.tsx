@@ -275,6 +275,10 @@ function Story() {
                 to follow, noise brought a familiar feeling of sensory overload, and
                 situational awareness took far more attention and energy.
               </p>
+              <p>
+                Her experience is her own. Ambient Thread is designed for anyone who wants more
+                say in everyday sound.
+              </p>
               <blockquote className="border-l-2 border-gold pl-6">
                 <p className="font-display text-2xl font-medium italic text-gold-bright">
                   &ldquo;The previous invisible privilege of balanced, two-sided listening

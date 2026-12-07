@@ -28,7 +28,7 @@ const body = Atkinson_Hyperlegible({
 
 const SITE_TITLE = "Ambient Thread Foundation | Sound Accessibility Nonprofit";
 const SITE_DESCRIPTION =
-  "A wellness-focused, accessibility-minded New Mexico nonprofit offering education, resources, and a future iOS audio-customization app for more comfortable everyday listening. Donate or get involved.";
+  "A wellness-focused nonprofit offering education, resources, and a future iOS audio-customization app for more comfortable everyday listening.";
 
 export const metadata: Metadata = {
   // ambientthread.org is attached to the Vercel project (DNS cut over), so
