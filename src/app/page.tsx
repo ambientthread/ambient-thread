@@ -656,49 +656,25 @@ function GetInvolved() {
                 Every donation moves the app closer to launch.
               </h3>
               <p className="mt-4 text-paper/75">
-                Help us reach $2,000 on Giving Tuesday to begin building the Ambient Thread iOS app
-                and the foundation behind it. Donations are tax-deductible and processed securely
+                Contributions go toward development and backend support for the foundation&rsquo;s
+                accessibility-focused iOS app. Donations are tax-deductible and processed securely
                 through Zeffy.
               </p>
             </div>
-            <div className="w-full lg:w-auto lg:max-w-lg lg:shrink-0">
-              <a
-                href={DONATE_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block rounded-full bg-gold px-8 py-4 text-center text-lg font-bold text-navy transition-colors duration-200 hover:bg-gold-bright sm:px-10"
-              >
-                Give to Our Founding Supporters Campaign
-              </a>
-              <h4 className="mt-8 text-sm font-bold uppercase tracking-[0.14em] text-gold-bright">
-                Where your gift goes
-              </h4>
-              <ul className="mt-3 space-y-2 text-paper/80">
-                {GIFT_BREAKDOWN.map((item) => (
-                  <li key={item.label}>
-                    <span className="font-semibold text-paper">{item.amount}:</span> {item.label}
-                  </li>
-                ))}
-              </ul>
-              <p className="mt-4 text-sm italic text-paper/60">
-                This is our proposed budget, and it may shift as we learn.
-              </p>
-            </div>
+            <a
+              href={DONATE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="shrink-0 rounded-full bg-gold px-10 py-4 text-lg font-bold text-navy transition-colors duration-200 hover:bg-gold-bright"
+            >
+              Donate
+            </a>
           </div>
         </div>
       </div>
     </section>
   );
 }
-
-const GIFT_BREAKDOWN = [
-  { amount: "$400", label: "App prototyping and development tools" },
-  { amount: "$350", label: "Accessibility feedback and user testing" },
-  { amount: "$350", label: "Technical and professional guidance" },
-  { amount: "$300", label: "Foundation operations and administration" },
-  { amount: "$200", label: "Community education and outreach" },
-  { amount: "$400", label: "Launch preparation and contingency" },
-];
 
 /* ----------------------------------- FAQ ------------------------------------ */
 
