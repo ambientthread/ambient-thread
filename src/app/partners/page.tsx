@@ -5,7 +5,7 @@ import { SITE_URL } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Partners | Ambient Thread Foundation",
   description:
-    "The partners and supporters helping the Ambient Thread Foundation build accessible, personalized listening tools for the sound-sensitive community.",
+    "The partners and supporters helping the Ambient Thread Foundation build accessible education, resources, and personalized audio-customization tools for everyday listening.",
   alternates: {
     canonical: `${SITE_URL}/partners`,
   },
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     siteName: "Ambient Thread Foundation",
     title: "Partners | Ambient Thread Foundation",
     description:
-      "The partners and supporters helping the Ambient Thread Foundation build accessible, personalized listening tools for the sound-sensitive community.",
+      "The partners and supporters helping the Ambient Thread Foundation build accessible education, resources, and personalized audio-customization tools for everyday listening.",
     locale: "en_US",
   },
 };
@@ -37,7 +37,7 @@ const PARTNERS = [
     urlLabel: "zeffy.com",
     email: null,
     description:
-      "Zeffy processes our online donations with zero platform or processing fees, which means 100% of every gift goes directly to our mission.",
+      "Zeffy, a free donation platform for nonprofits, processes our online gifts securely. Zeffy does not charge the foundation any platform or payment processing fees, so the full amount of every donation reaches us. At checkout, donors may choose to add an optional tip to support Zeffy, separate from their gift.",
   },
 ];
 

@@ -59,13 +59,14 @@ function Hero() {
           The world is loud.
         </h1>
         <p className="font-display mt-4 max-w-2xl text-2xl font-medium italic text-paper/90 sm:text-3xl">
-          We want to help people navigate it with more clarity and confidence.
+          We want to help people move through it with more comfort and choice.
         </p>
 
         <p className="mt-8 max-w-xl text-lg text-paper/80">
-          Ambient Thread Foundation brings inclusive, personalized audio management to the
-          sound-sensitive community: thoughtful software for people with different hearing
-          and auditory needs.
+          Ambient Thread Foundation is a wellness-focused, accessibility-minded nonprofit
+          offering education, resources, and a future app for personalizing how everyday sound
+          feels, in busy restaurants, at gatherings, on a commute, or wherever you want more
+          say in your listening.
         </p>
 
         <div className="mt-10 flex flex-wrap items-center gap-4">
@@ -89,7 +90,7 @@ function Hero() {
         <div className="mt-14 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm text-paper/60">
           <span className="flex items-center gap-2">
             <IconHeadphones className="h-5 w-5 text-gold" />
-            Works with the headphones you already own
+            Designed with everyday headphones in mind
           </span>
           <span className="flex items-center gap-2">
             <IconHeart className="h-5 w-5 text-gold" />
@@ -108,11 +109,11 @@ function Hero() {
 
 /* --------------------------- Outcomes strip -------------------------------- */
 
-const OUTCOMES = ["Everyday Comfort", "Situational Awareness", "Communication", "Connection"];
+const OUTCOMES = ["Everyday Comfort", "Personal Choice", "Listening Preferences", "Connection"];
 
 function OutcomesStrip() {
   return (
-    <section aria-label="What we work to improve" className="border-y border-gold/25 bg-navy-deep">
+    <section aria-label="What we focus on" className="border-y border-gold/25 bg-navy-deep">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-10 gap-y-3 px-5 py-6 sm:px-8">
         {OUTCOMES.map((o, i) => (
           <span key={o} className="flex items-center gap-10">
@@ -151,23 +152,25 @@ function Mission() {
           <div className="lg:col-span-7">
             <div className="space-y-8 text-lg leading-relaxed text-ink-soft">
               <p>
-                The Ambient Thread Foundation is a nonprofit organization focused on making
-                everyday listening easier, more accessible, and more inclusive for people with
-                different hearing and auditory needs.
+                The Ambient Thread Foundation is a wellness-focused, accessibility-minded
+                nonprofit working to make everyday listening more comfortable, accessible, and
+                inclusive for people who experience sound in their own way and want more say in
+                how it feels.
               </p>
               <p>
-                We provide education, peer-informed support, resource navigation, and an open
-                source app for people who have sound sensitivities, such as those who are
-                single-sided deaf or hard of hearing.
+                We offer education, peer-informed support, and resource navigation, and we are
+                developing a future open source audio-customization app for anyone who wants more
+                choice in everyday sound, whether that is a loud restaurant, a crowded event, or a
+                busy commute.
               </p>
               <p>
-                Our goal is to create thoughtful, easy-to-use software that helps people feel
-                more comfortable, aware, and connected to the world around them.
+                Our goal is to create thoughtful, easy-to-use software that puts people in
+                control of their own listening preferences, so everyday sound can feel more
+                comfortable and more their own.
               </p>
               <p>
-                By making these tools more accessible and affordable, we hope to improve
-                everyday comfort, situational awareness, communication, and connection for
-                more people.
+                By making these tools accessible and affordable, we hope to bring more comfort,
+                choice, and connection to everyday listening for more people.
               </p>
             </div>
 
@@ -179,8 +182,8 @@ function Mission() {
                 <div>
                   <p className="font-bold text-ink">Accessible by design</p>
                   <p className="text-ink-soft">
-                    Built for people with different hearing and auditory needs, not adapted for
-                    them as an afterthought.
+                    Accessibility is part of the plan from the very start, not added as an
+                    afterthought.
                   </p>
                 </div>
               </li>
@@ -191,8 +194,8 @@ function Mission() {
                 <div>
                   <p className="font-bold text-ink">Personal, not one-size-fits-all</p>
                   <p className="text-ink-soft">
-                    Each person experiences hearing differently, so listening tools should be
-                    customizable to the individual.
+                    Everyone experiences sound differently, so listening tools should adjust to
+                    each person&rsquo;s preferences.
                   </p>
                 </div>
               </li>
@@ -203,8 +206,8 @@ function Mission() {
                 <div>
                   <p className="font-bold text-ink">Affordable on purpose</p>
                   <p className="text-ink-soft">
-                    Specialized audio hardware can be prohibitively expensive. Software on the
-                    phone you already carry should not be.
+                    Audio customization should not be a luxury. We are designing for the phone
+                    you already carry, with affordability as a core goal.
                   </p>
                 </div>
               </li>
@@ -279,18 +282,10 @@ function Story() {
                 </p>
               </blockquote>
               <p>
-                While adjusting to managing sound from a single dominant side, she encountered
-                a consistent frustration: a lack of accessible consumer software options to
-                help balance everyday environmental noise. The existing specialized audio
-                hardware options were prohibitively expensive and lacked customizable consumer
-                flexibility.
-              </p>
-              <p>
-                That experience became the foundation for our work. Though we are aware that
-                each person experiences hearing loss differently, our goal is to present an
-                innovative, user-friendly mobile application. We believe sophisticated
-                environmental audio solutions should be accessible to anyone interested in
-                optimizing their daily listening.
+                Her experience made her curious how much choice people have over everyday
+                sound. That curiosity became Ambient Thread. Everyone experiences sound
+                differently, and flexible audio customization should be accessible to anyone who
+                wants more comfort and choice.
               </p>
             </div>
           </div>
@@ -305,33 +300,33 @@ function Story() {
 const APP_FEATURES = [
   {
     icon: IconHeadphones,
-    title: "The headphones you already own",
-    text: "Designed to help you get more out of standard iOS devices and everyday headphones, with no specialized, costly audio equipment required.",
+    title: "Designed with everyday headphones in mind",
+    text: "We are designing for standard iOS devices and the headphones many people already use. We will share which headphones work as testing continues.",
   },
   {
     icon: IconSliders,
-    title: "Advanced sound routing",
-    text: "Personalized routing brings features typically associated with expensive dedicated hardware to the phone in your pocket.",
+    title: "Settings you control",
+    text: "Adjust how your audio sounds to match your own listening preferences, and change it whenever you like.",
   },
   {
     icon: IconEar,
-    title: "Built for asymmetrical listening",
-    text: "Made for people who experience uneven listening environments, including those who rely more heavily on one side for hearing.",
+    title: "Your preferred side",
+    text: "A left-right balance control lets you choose how sound is split between your left and right ear, set however feels best to you.",
   },
   {
     icon: IconConversation,
-    title: "Follow conversations more easily",
-    text: "Helping you keep up with the people in front of you, even when the room around you refuses to cooperate.",
+    title: "Saved presets",
+    text: "Save your favorite setups for the places you go, like dinner out, a family gathering, or your commute, and switch between them with a tap.",
   },
   {
     icon: IconCompass,
-    title: "Stay aware of your surroundings",
-    text: "Support for situational awareness, so you can stay connected to what is happening around you.",
+    title: "Your surroundings setting",
+    text: "Choose how much outside sound mixes in with your audio. It is your setting to adjust, on or off, anytime.",
   },
   {
     icon: IconHeart,
-    title: "Comfort in louder spaces",
-    text: "Feel more at ease in restaurants, gatherings, and busy places that used to feel overwhelming.",
+    title: "Comfort on your terms",
+    text: "Made for everyday comfort in restaurants, gatherings, and busy places, shaped by the choices you make.",
   },
 ];
 
@@ -385,10 +380,10 @@ function PhoneIllustration() {
         {/* Ambient level card */}
         <rect x="40" y="380" width="220" height="72" rx="14" fill="#0B132B" stroke="#D0B040" strokeOpacity="0.3" />
         <text x="58" y="410" fill="#F7F2E6" fontSize="13" opacity="0.8">
-          Environment
+          Saved preset
         </text>
         <text x="58" y="434" fill="#E3C96A" fontSize="15" fontWeight="700">
-          Softened for comfort
+          Dinner out
         </text>
 
         {/* Thread flourish */}
@@ -414,10 +409,9 @@ function AppSection() {
             An accessibility-focused audio app for iOS.
           </h2>
           <p className="mt-6 text-lg text-ink-soft">
-            Our flagship iOS app is being developed to help users get more out of the
-            headphones they already own. Expected in 2027, it will use advanced sound-routing
-            technology to bring features typically associated with specialized, costly audio
-            equipment to standard iOS devices.
+            Our flagship iOS app is being developed as a consumer audio-customization tool
+            that lets you shape everyday sound to your own preferences. We are aiming for 2027,
+            and timing may shift as we build and test. We will share updates along the way.
           </p>
         </div>
 
@@ -439,9 +433,9 @@ function AppSection() {
 
             <blockquote className="mt-12 border-l-2 border-gold pl-6">
               <p className="font-display text-2xl font-medium italic text-ink">
-                This is not about creating a single &ldquo;correct&rdquo; way to hear. It is
-                about expanding control, choice, and access for people whose listening needs
-                are too often overlooked.
+                This is not about creating a single &ldquo;correct&rdquo; way to listen. It is
+                about expanding control, choice, and access for people whose listening
+                preferences are too often overlooked.
               </p>
             </blockquote>
 
@@ -458,9 +452,9 @@ function AppSection() {
           <div className="order-1 lg:order-2 lg:col-span-5">
             <PhoneIllustration />
             <div className="mx-auto mt-10 max-w-[300px] rounded-lg bg-navy p-6 text-center">
-              <p className="eyebrow text-gold-bright">Expected</p>
+              <p className="eyebrow text-gold-bright">Aiming for</p>
               <p className="font-display mt-1 text-5xl font-semibold text-paper">2027</p>
-              <p className="mt-2 text-sm text-paper/70">on iOS</p>
+              <p className="mt-2 text-sm text-paper/70">on iOS, timing may change</p>
             </div>
           </div>
         </div>
@@ -473,9 +467,9 @@ function AppSection() {
 
 const BUILDING_NOW = [
   "Further develop the concept and technology behind our future iOS application",
-  "Learn from people with lived experience of hearing loss, asymmetrical hearing, sound sensitivity, and difficult listening environments",
+  "Learn from people about the everyday sound situations they navigate, from busy restaurants to crowded events, and the listening preferences that matter to them",
   "Build relationships with accessibility advocates, audio and technology professionals, community organizations, and potential collaborators",
-  "Explore ways to make personalized audio support more understandable, attainable, and inclusive",
+  "Explore ways to make personalized audio customization more understandable, attainable, and inclusive",
   "Shape future educational, advocacy, and community-resource efforts alongside the people they are intended to serve",
 ];
 
@@ -492,9 +486,9 @@ function HowWereBuilding() {
             </h2>
             <div className="mt-8 space-y-6 text-lg leading-relaxed text-paper/80">
               <p>
-                Ambient Thread Foundation envisions a world where people with different
-                auditory needs can move through daily life with greater confidence, comfort,
-                and connection. Sound is such a large part of everyday moments that people
+                Ambient Thread Foundation envisions a world where everyone, whatever their sound
+                preferences, can move through daily life with more comfort, choice, and
+                connection. Sound is such a large part of everyday moments that people
                 forget so many of us experience sound differently.
               </p>
               <p>
@@ -551,9 +545,9 @@ function HowWereBuilding() {
               <p className="eyebrow text-gold-bright">More Than an App</p>
               <p className="mt-4 leading-relaxed text-paper/80">
                 We are committed to more than building an app. Through advocacy, education,
-                and community-based inclusion efforts, we hope to make helpful listening
-                technology easier to understand and more accessible to the people who could
-                benefit from it.
+                and community-based inclusion efforts, we hope to make audio customization easier
+                to understand and more accessible to anyone who wants more comfort and choice in
+                how they experience sound.
               </p>
             </div>
           </div>
@@ -572,7 +566,7 @@ const INVOLVEMENT = [
   },
   {
     title: "Share your perspective",
-    text: "Email us your story with permission to share. Give insights about what makes you unique and how hearing loss or sensitivity affects you. Help us understand what support would make the greatest difference.",
+    text: "Email us your story with permission to share. Tell us about the everyday sound situations you navigate and the listening preferences that matter to you. Help us understand what support would make the greatest difference.",
   },
   {
     title: "Make an introduction",
@@ -588,7 +582,7 @@ const INVOLVEMENT = [
   },
   {
     title: "Stay in the loop",
-    text: "Become a founding supporter: follow us on Instagram for launch updates, behind-the-scenes progress, and first access to opportunities.",
+    text: "Become a hearing accessibility champion: follow us on Instagram for project updates, behind-the-scenes progress, and first access to opportunities.",
   },
 ];
 
@@ -653,12 +647,18 @@ function GetInvolved() {
             <div className="max-w-xl">
               <p className="eyebrow text-gold-bright">Support the Work</p>
               <h3 className="font-display mt-3 text-3xl font-semibold text-paper sm:text-4xl">
-                Every donation moves the app closer to launch.
+                Every gift helps build what comes next.
               </h3>
               <p className="mt-4 text-paper/75">
-                Contributions go toward development and backend support for the foundation&rsquo;s
-                accessibility-focused iOS app. Donations are tax-deductible and processed securely
-                through Zeffy.
+                Help us reach our $2,000 goal to begin building the Ambient Thread app and the
+                foundation behind it. As a 501(c)(3) public charity, we can accept donations that
+                are tax-deductible to the extent allowed by law, and every gift is processed
+                securely through Zeffy.
+              </p>
+              <p className="mt-4 text-sm text-paper/55">
+                Our future app is for general wellness and personal audio customization. It is not
+                a medical device, a hearing aid, or a treatment. See the full statement in the
+                footer.
               </p>
             </div>
             <a
@@ -685,11 +685,11 @@ const FAQS = [
   },
   {
     q: "Do you accept in-kind donations (supplies, equipment, or services)?",
-    a: "Yes! We welcome professional pro-bono services and specific community supplies for the hearing sensitive communities. Please contact our team before sending items so that we can coordinate.",
+    a: "Yes! We welcome professional pro-bono services and specific supplies for our community programs. Please contact our team before sending items so that we can coordinate.",
   },
   {
     q: "Is my donation tax-deductible?",
-    a: "Yes. The Ambient Thread Foundation is recognized by the IRS as a 501(c)(3) tax-exempt public charity, so your donation is tax-deductible to the fullest extent allowed by law. Our exemption is effective as of our formation date (August 5, 2026), which means gifts made since then also qualify. Please keep your receipt, and consult a tax professional about your individual situation.",
+    a: "Yes. The Ambient Thread Foundation is recognized by the IRS as a 501(c)(3) tax-exempt public charity, so your donation is tax-deductible to the extent allowed by law. Our exemption is effective as of our formation date (August 5, 2026), which means gifts made since then also qualify. Please keep your receipt, and consult a tax professional about your individual situation.",
   },
   {
     q: "Where can I find your EIN or official registration details?",
@@ -697,7 +697,7 @@ const FAQS = [
   },
   {
     q: "Are there any transaction fees taken out of my online donation?",
-    a: "No! We use Zeffy to process our online donations, which means 100% of your gift goes directly to our mission. Zeffy does not charge us any platform or credit card processing fees.",
+    a: "No. We use Zeffy, a free donation platform for nonprofits, to process online gifts securely. Zeffy does not charge the foundation any platform or payment processing fees, so the full amount of your donation reaches us. At checkout, Zeffy may invite you to add an optional tip to support its platform. That tip is separate from your donation, and you can change it to $0.",
   },
   {
     q: "Can I volunteer remotely from any location?",
