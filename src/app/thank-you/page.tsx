@@ -57,8 +57,8 @@ export default function ThankYouPage() {
             </h1>
             <p className="mt-6 max-w-2xl text-lg text-paper/80">
               Thank you for reaching out. We are so glad you are here. Every message helps us
-              make everyday listening easier, more accessible, and more inclusive for people with
-              different hearing and auditory needs.
+              make everyday listening more comfortable, accessible, and inclusive for everyone,
+              whatever their sound preferences.
             </p>
           </div>
         </section>

@@ -1,19 +1,19 @@
 # Ambient Thread Foundation
 
-> A nonprofit organization making everyday listening easier, more accessible, and more inclusive for people with different hearing and auditory needs — including people who are single-sided deaf, hard of hearing, or sound-sensitive.
+> A wellness-focused, accessibility-minded nonprofit offering education, resources, and a future consumer audio-customization app, so people can bring more comfort and choice to everyday sound, from busy restaurants and gatherings to the daily commute.
 
 Website: https://ambientthread.org
 
 ## Who we are
 
-- Registered New Mexico non-profit organization (founded August 5, 2026). Federal 501(c)(3) tax-exempt status is pending with the IRS. EIN: 42-4819969.
+- Registered New Mexico non-profit organization (founded August 5, 2026). Recognized by the IRS as a 501(c)(3) tax-exempt public charity (determination letter dated September 17, 2026; exemption effective August 5, 2026). Donations are tax-deductible to the extent allowed by law. EIN: 42-4819969.
 - Founded by Melissa Burns, who became single-sided deaf at age 37 after surgery to remove an acoustic neuroma in 2024.
 - Remote organization. Mailing address: 1209 Mountain Road Pl NE, Ste N, Albuquerque, NM 87110, USA.
 
 ## What we offer
 
-- An accessibility-focused iOS audio app, expected in 2027: personalized sound routing and listening balance using standard iOS devices and the headphones people already own — no specialized, costly audio hardware required. Built for asymmetrical listening, easier conversation-following, situational awareness, and comfort in loud spaces.
-- Education, peer-informed support, and resource navigation for the sound-sensitive community.
+- A future iOS audio-customization app, currently in development (aiming for 2027; timing may change). It is designed around user control: a left-right balance setting and saved presets for everyday places. Headphone compatibility will be confirmed during testing.
+- Education, peer-informed support, and resource navigation for anyone who wants more comfort and choice in everyday sound.
 - Volunteer, advisory, and leadership-pipeline opportunities (remote-friendly).
 
 Important: the app is intended for general wellness and everyday audio customization. It is not a medical device, hearing aid, or treatment for hearing loss.
@@ -21,7 +21,7 @@ Important: the app is intended for general wellness and everyday audio customiza
 ## Pricing and donations
 
 - The foundation's programs and website are free to use. App pricing has not been announced; affordability is a stated goal.
-- Donations are processed through Zeffy with zero platform or processing fees, so 100% of each gift goes to the mission: https://www.zeffy.com/en-US/donation-form/donate-to-pay-our-developer-and-backend-support
+- Donations are processed securely through Zeffy, a free donation platform for nonprofits. Zeffy does not charge the foundation platform or payment processing fees, so the full amount of each donation reaches the foundation; donors may add an optional tip to Zeffy, separate from their gift: https://www.zeffy.com/en-US/donation-form/donate-to-pay-our-developer-and-backend-support
 
 ## Key pages
 

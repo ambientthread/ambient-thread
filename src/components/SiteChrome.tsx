@@ -127,8 +127,8 @@ export function Footer() {
         <div className="max-w-4xl space-y-2 leading-relaxed text-paper/90">
           <p>
             <strong className="text-paper">Ambient Thread Foundation</strong> is a 501(c)(3)
-            tax-exempt public charity (EIN 42-4819969). Making everyday listening easier, for
-            everyone.
+            tax-exempt public charity (EIN 42-4819969). Making everyday listening more comfortable,
+            for everyone.
           </p>
           <p>Donations are tax-deductible to the extent allowed by law.</p>
         </div>
