@@ -33,14 +33,14 @@ export default function TermsPage() {
           body: (
             <>
               <p>
-                Everything on this site is general information about our mission, our community and the listening
-                app we are developing. It is not medical advice, diagnosis or treatment. The app and the foundation are
-                intended solely for general wellness purposes; the app is not an FDA-approved medical device or a
-                registered hearing aid.
+                Everything on this site is general information about our mission, our community, and the
+                audio-customization app we are developing. It is not medical advice, diagnosis, or treatment. The app is
+                intended for general wellness and everyday audio customization. It is not a medical device or hearing
+                aid, and it is not intended to diagnose, treat, or compensate for hearing loss or any medical condition.
               </p>
               <p>
-                If you have hearing loss, sudden changes in your hearing, or any medical concern, please talk to a
-                licensed healthcare professional.
+                If you have concerns about your hearing, sudden changes in your hearing, or any medical concern, please
+                talk with a licensed healthcare professional.
               </p>
             </>
           ),
