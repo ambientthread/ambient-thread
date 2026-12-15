@@ -40,6 +40,8 @@ export type Guide = {
   closing?: string;
   /** Optional line under the closing, ending in a link. */
   closingNote?: { text: string; linkText: string; href: string };
+  /** Optional small-print note shown at the bottom of the guide. */
+  footnote?: string;
 };
 
 export const GUIDES: Guide[] = [
@@ -344,6 +346,8 @@ export const GUIDES: Guide[] = [
       },
     ],
     closing: "No, you\u2019re not locked into one mode forever.",
+    footnote:
+      "Ambient Thread Foundation is not affiliated with Apple. Features vary by model and software. This guide is general information and not medical advice. Our app in development is for general wellness and everyday consumer audio customization. It is not a medical device or hearing aid.",
   },
 ];
 
