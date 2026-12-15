@@ -40,6 +40,8 @@ export type Guide = {
   closing?: string;
   /** Optional line under the closing, ending in a link. */
   closingNote?: { text: string; linkText: string; href: string };
+  /** Optional small-print note shown at the bottom of the guide. */
+  footnote?: string;
 };
 
 export const GUIDES: Guide[] = [
@@ -269,6 +271,83 @@ export const GUIDES: Guide[] = [
       },
     ],
     closing: "Ambient Thread Foundation\u2019s goal is connection, not perfect listening.",
+  },
+  {
+    // Slug matches the imported PDF (public/downloads/tech-pocket-guide-1.pdf) so the download button appears.
+    slug: "tech-pocket-guide-1",
+    title: "Tech in Your Pocket, Part 1: Listening Modes",
+    summary:
+      "Your AirPods have three listening modes. A quick, friendly guide to choosing how much of the world you hear.",
+    intro: "A quick, friendly guide to choosing how much of the world you hear.",
+    tagline: "You\u2019ve got options. Here\u2019s the quick version.",
+    sections: [
+      {
+        heading: "Mode comparison",
+        kind: "list",
+        items: [
+          { label: "Transparency", text: "Lets you hear the world around you, while still enjoying your audio." },
+          { label: "Noise Cancellation", text: "Helps block unwanted noise so you can focus on what you\u2019re hearing." },
+          { label: "Off", text: "Turns off both features for a more open, natural listening experience." },
+        ],
+      },
+      {
+        heading: "Switching between modes",
+        kind: "list",
+        items: [
+          { label: "Open Control Center", text: "On your iPhone or iPad." },
+          { label: "Tap the AirPods tile", text: "To open the listening mode options." },
+          { label: "Choose your mode", text: "And you\u2019re all set." },
+        ],
+      },
+      {
+        heading: "Adaptive customization",
+        kind: "text",
+        items: [
+          {
+            text: "Your AirPods can adjust to your surroundings, automatically switching between modes when the environment changes.",
+          },
+        ],
+      },
+      {
+        heading: "Cycle customization",
+        kind: "text",
+        items: [
+          {
+            text: "You can also choose a customized cycle\u2014like Transparency for a while, then Noise Cancellation for focus\u2014based on your day or activity.",
+          },
+        ],
+      },
+      {
+        heading: "Compatibility notes",
+        kind: "text",
+        items: [
+          {
+            text: "These listening modes work with AirPods Pro (1st and 2nd generation), AirPods (3rd generation) and AirPods 4, with the latest software.",
+          },
+        ],
+      },
+      {
+        heading: "How much world do you want right now?",
+        kind: "list",
+        items: [
+          {
+            label: "Noise Cancellation",
+            text: "Blocks out external noise to help you focus. Good for: focus time, commutes, a noisy room.",
+          },
+          {
+            label: "Transparency",
+            text: "Lets you hear the sounds around you. Good for: walking around, chatting with a barista, staying tuned to your surroundings.",
+          },
+          {
+            label: "Adaptive",
+            text: "Blends the other two and automatically adjusts the level of noise control as your environment changes. Good for: days that change from quiet to loud and back.",
+          },
+        ],
+      },
+    ],
+    closing: "No, you\u2019re not locked into one mode forever.",
+    footnote:
+      "Ambient Thread Foundation is not affiliated with Apple. Features vary by model and software. This guide is general information and not medical advice. Our app in development is for general wellness and everyday consumer audio customization. It is not a medical device or hearing aid.",
   },
 ];
 

@@ -154,6 +154,11 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
                 .
               </p>
             )}
+            {guide.footnote && (
+              <p className="mx-auto mt-14 max-w-2xl border-t border-navy/15 pt-6 text-center text-sm leading-relaxed text-ink-soft">
+                {guide.footnote}
+              </p>
+            )}
           </article>
         </div>
 
