@@ -3,36 +3,10 @@
   "manifest": [
     {
       "kind": "doc",
-      "repoPath": "business-info/guide-sound-accessibility.md",
-      "originalName": "Guide_Sound Accessibility.pdf",
-      "extractedTextPath": "business-info/guide-sound-accessibility.md"
-    },
-    {
-      "kind": "doc",
-      "repoPath": "business-info/guide-noisy-environment-conversation.md",
-      "originalName": "Guide_Noisy Environment Conversation.pdf",
-      "extractedTextPath": "business-info/guide-noisy-environment-conversation.md"
-    },
-    {
-      "kind": "doc",
-      "repoPath": "business-info/guide-noise-friendly-public-spaces.md",
-      "originalName": "Guide_Noise-Friendly Public Spaces.pdf",
-      "extractedTextPath": "business-info/guide-noise-friendly-public-spaces.md"
-    },
-    {
-      "kind": "photo",
-      "repoPath": "public/images/business/guide-what-is-sound-accessibility.webp",
-      "originalName": "Guide_What is Sound Accessibility.jpg"
-    },
-    {
-      "kind": "photo",
-      "repoPath": "public/images/business/guide-conversations-in-noisy-places.webp",
-      "originalName": "Guide_Conversations in Noisy Places.jpg"
-    },
-    {
-      "kind": "photo",
-      "repoPath": "public/images/business/guide-make-everyday-outings-easier.webp",
-      "originalName": "Guide_Make Everyday Outings Easier.jpg"
+      "repoPath": "business-info/tech-pocket-guide-1.md",
+      "originalName": "Tech Pocket Guide 1.pdf",
+      "extractedTextPath": "business-info/tech-pocket-guide-1.md",
+      "pdfPath": "public/downloads/tech-pocket-guide-1.pdf"
     }
   ]
 }
