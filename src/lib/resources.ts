@@ -349,6 +349,80 @@ export const GUIDES: Guide[] = [
     footnote:
       "Ambient Thread Foundation is not affiliated with Apple. Features vary by model and software. This guide is general information and not medical advice. Our app in development is for general wellness and everyday consumer audio customization. It is not a medical device or hearing aid.",
   },
+  {
+    // Slug matches the imported PDF (public/downloads/tech-pocket-guide-2.pdf) so the download button appears.
+    slug: "tech-pocket-guide-2",
+    title: "Tech in Your Pocket, Part 2: Sound for Focus, Calm, and Rest",
+    summary: "Two free settings already on your iPhone, for building the listening space you like.",
+    intro: "Two free settings already on your iPhone, for building the listening space you like.",
+    tagline: "Small changes can make a big difference.",
+    sections: [
+      {
+        heading: "Background Sounds",
+        kind: "text",
+        items: [
+          { text: "Apple built soft background sounds into the iPhone to help with focus, calm, and rest." },
+        ],
+      },
+      {
+        heading: "Some of the sounds to choose from",
+        kind: "list",
+        columns: 2,
+        items: [
+          { text: "Balanced noise" },
+          { text: "Bright noise" },
+          { text: "Dark noise" },
+          { text: "Ocean" },
+          { text: "Rain" },
+          { text: "Stream" },
+          { text: "Boat" },
+          { text: "Bus" },
+          { text: "Train" },
+          { text: "Airplane" },
+          { text: "And more" },
+        ],
+      },
+      {
+        heading: "How to turn it on",
+        kind: "list",
+        items: [
+          { label: "Step 1", text: "Open Settings." },
+          { label: "Step 2", text: "Tap Accessibility \u2192 Audio & Visual \u2192 Background Sounds." },
+          { label: "Step 3", text: "Pick a sound and set its volume." },
+          { label: "Step 4", text: "Choose whether it plays while other media is playing." },
+        ],
+      },
+      {
+        heading: "Own Your Volume",
+        kind: "text",
+        items: [
+          {
+            text: "Your iPhone can set a maximum headphone volume. Look in Settings \u2192 Sounds & Haptics \u2192 Headphone Safety \u2192 Reduce Loud Audio.",
+          },
+        ],
+      },
+      {
+        heading: "Quick Tips",
+        kind: "list",
+        items: [
+          { text: "Try one sound for a week before you switch." },
+          { text: "Set the volume low, then adjust." },
+          { text: "Use a different sound for work and for winding down." },
+        ],
+      },
+      {
+        heading: "Good to know",
+        kind: "list",
+        items: [
+          { text: "Menu names and options vary by iPhone model and iOS version." },
+          { text: "Not all features are on every device." },
+        ],
+      },
+    ],
+    closing: "Think of it as a dimmer switch for your day, not a fix for anything.",
+    footnote:
+      "Ambient Thread Foundation is not affiliated with Apple. This guide is general information, not medical advice. Our app in development is for general wellness and everyday consumer audio customization. It is not a medical device or hearing aid. Questions about your hearing? Talk with a licensed healthcare professional.",
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
