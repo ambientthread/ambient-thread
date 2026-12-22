@@ -365,7 +365,7 @@ export const GUIDES: Guide[] = [
         ],
       },
       {
-        heading: "Sounds to choose from",
+        heading: "Some of the sounds to choose from",
         kind: "list",
         columns: 2,
         items: [
@@ -375,6 +375,11 @@ export const GUIDES: Guide[] = [
           { text: "Ocean" },
           { text: "Rain" },
           { text: "Stream" },
+          { text: "Boat" },
+          { text: "Bus" },
+          { text: "Train" },
+          { text: "Airplane" },
+          { text: "And more" },
         ],
       },
       {
