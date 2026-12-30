@@ -7,6 +7,8 @@ export type GuideItem = {
   text: string;
   /** Render as a spoken phrase, in quotation marks. */
   quote?: boolean;
+  /** Optional link shown right after the text (for example a source citation). */
+  link?: { text: string; href: string };
 };
 
 export type GuideSection = {
@@ -528,7 +530,7 @@ export const GUIDES: Guide[] = [
             text: "To customize sound, it can use results from the AirPods Hearing Test or an audiogram from a hearing healthcare professional.",
           },
           { text: "Not sure it\u2019s right for you? Ask a professional." },
-          { text: "Source: support.apple.com/en-us/120992" },
+          { text: "Source:", link: { text: "support.apple.com/en-us/120992", href: "https://support.apple.com/en-us/120992" } },
         ],
       },
     ],
