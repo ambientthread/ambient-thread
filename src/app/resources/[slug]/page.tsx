@@ -82,7 +82,17 @@ function Section({ section }: { section: GuideSection }) {
       ) : section.kind === "text" ? (
         <div className="space-y-4 px-6 py-5 leading-relaxed text-ink-soft">
           {section.items.map((item) => (
-            <p key={item.text}>{item.text}</p>
+            <p key={item.text}>
+              {item.text}
+              {item.link && (
+                <>
+                  {" "}
+                  <a href={item.link.href} target="_blank" rel="noopener noreferrer" className="break-all font-bold text-ink underline underline-offset-4 hover:text-ink-soft">
+                    {item.link.text}
+                  </a>
+                </>
+              )}
+            </p>
           ))}
         </div>
       ) : (

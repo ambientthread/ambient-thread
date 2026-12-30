@@ -3,10 +3,10 @@
   "manifest": [
     {
       "kind": "doc",
-      "repoPath": "business-info/tech-pocket-guide-2.md",
-      "originalName": "Tech Pocket Guide 2.pdf",
-      "extractedTextPath": "business-info/tech-pocket-guide-2.md",
-      "pdfPath": "public/downloads/tech-pocket-guide-2.pdf"
+      "repoPath": "business-info/tech-pocket-guide-3.md",
+      "originalName": "Tech Pocket Guide 3.pdf",
+      "extractedTextPath": "business-info/tech-pocket-guide-3.md",
+      "pdfPath": "public/downloads/tech-pocket-guide-3.pdf"
     }
   ]
 }

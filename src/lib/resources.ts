@@ -7,6 +7,8 @@ export type GuideItem = {
   text: string;
   /** Render as a spoken phrase, in quotation marks. */
   quote?: boolean;
+  /** Optional link shown right after the text (for example a source citation). */
+  link?: { text: string; href: string };
 };
 
 export type GuideSection = {
@@ -422,6 +424,119 @@ export const GUIDES: Guide[] = [
     closing: "Think of it as a dimmer switch for your day, not a fix for anything.",
     footnote:
       "Ambient Thread Foundation is not affiliated with Apple. This guide is general information, not medical advice. Our app in development is for general wellness and everyday consumer audio customization. It is not a medical device or hearing aid. Questions about your hearing? Talk with a licensed healthcare professional.",
+  },
+  {
+    // Slug matches the imported PDF (public/downloads/tech-pocket-guide-3.pdf) so the download button appears.
+    slug: "tech-pocket-guide-3",
+    title: "Tech in Your Pocket, Part 3: A Five-Minute Hearing Check, and What Comes Next",
+    summary: "Your AirPods might be able to tell you when it\u2019s time to see an audiologist.",
+    intro: "Your AirPods might be able to tell you when it\u2019s time to see an audiologist.",
+    sections: [
+      {
+        heading: "What it is",
+        kind: "text",
+        number: 1,
+        items: [
+          {
+            text: "AirPods Pro 2 and AirPods Pro 3 have a built-in Hearing Test for adults 18 and older. It takes about five minutes.",
+          },
+          {
+            text: "You need AirPods Pro 2 or 3, the latest firmware, and a compatible iPhone or iPad with the latest software.",
+          },
+        ],
+      },
+      {
+        heading: "How to take it",
+        kind: "list",
+        number: 2,
+        items: [
+          { label: "01 Find a quiet room", text: "Background noise matters. Choose a comfortable place where you won\u2019t be disturbed." },
+          { label: "02 Check the fit", text: "Use a secure, comfortable ear-tip fit. Make sure the AirPods have enough battery." },
+          { label: "03 Start the test", text: "With AirPods in, go to Settings \u2192 your AirPods \u2192 Hearing Health \u2192 Take a Hearing Test." },
+          { label: "04 Tap for tones", text: "Tap the screen whenever you hear a tone. You\u2019ll hear tones at different volumes." },
+        ],
+      },
+      {
+        heading: "Already have an audiogram?",
+        kind: "text",
+        items: [
+          {
+            text: "Tap Add Hearing Test Result, then follow the onscreen instructions. After adding the test results, you can access them in the Health app.",
+          },
+        ],
+      },
+      {
+        heading: "Results, then next steps",
+        kind: "list",
+        items: [
+          {
+            text: "Results show a hearing level, a classification, and suggested next steps \u2014 then help you prepare for a professional conversation.",
+          },
+          { label: "Hearing level \u00b7 dB HL", text: "The quietest sounds you can hear." },
+          { label: "Classification", text: "Categories range from normal to profound." },
+          {
+            text: "Higher numbers mean sounds need to be louder for you to hear them. 10 dB HL can mean very quiet sounds are audible; 60 dB HL means you need louder sounds.",
+          },
+        ],
+      },
+      {
+        heading: "Common classifications",
+        kind: "list",
+        items: [
+          { label: "Normal", text: "0\u201320 dB HL" },
+          { label: "Mild", text: "21\u201340 dB HL" },
+          { label: "Moderate", text: "41\u201360 dB HL" },
+          { label: "Severe", text: "61\u201380 dB HL" },
+          { label: "Profound", text: "81+ dB HL" },
+        ],
+      },
+      {
+        heading: "A hearing test isn\u2019t a diagnosis",
+        kind: "text",
+        items: [
+          {
+            text: "Only a licensed audiologist or healthcare professional can tell you what\u2019s going on. If your results raise questions, bring them along.",
+          },
+        ],
+      },
+      {
+        heading: "Bring results to an appointment",
+        kind: "text",
+        items: [
+          {
+            text: "Open the Health app and find your hearing test results. Choose the option to save your audiogram as a PDF, then bring it to your appointment or share it with your doctor.",
+          },
+        ],
+      },
+      {
+        heading: "Questions to ask an audiologist",
+        kind: "list",
+        items: [
+          { text: "Should I have a full hearing evaluation?" },
+          { text: "What does my classification mean?" },
+          { text: "What type of hearing loss do I have (sensorineural, conductive, or mixed), and is it asymmetrical?" },
+          { text: "Do I need to see an ENT specialist as well?" },
+          { text: "Am I a candidate for Rx Hearing Aids and what advantages do they offer over my AirPods?" },
+        ],
+      },
+      {
+        heading: "About the Hearing Aid feature",
+        kind: "text",
+        items: [
+          {
+            text: "AirPods Pro 2 and AirPods Pro 3 also have a Hearing Aid feature. The FDA authorized it as over-the-counter software for adults 18+ with perceived mild to moderate hearing loss. It isn\u2019t available in all regions.",
+          },
+          {
+            text: "To customize sound, it can use results from the AirPods Hearing Test or an audiogram from a hearing healthcare professional.",
+          },
+          { text: "Not sure it\u2019s right for you? Ask a professional." },
+          { text: "Source:", link: { text: "support.apple.com/en-us/120992", href: "https://support.apple.com/en-us/120992" } },
+        ],
+      },
+    ],
+    closing: "Small check. A healthier tomorrow.",
+    footnote:
+      "Ambient Thread Foundation is not affiliated with Apple. Features vary by model and software. This guide is general information, not medical advice. Our app in development is for general wellness and everyday consumer audio customization. It is not a medical device or hearing aid. Questions about your hearing? Talk with a licensed healthcare professional.",
   },
 ];
 
